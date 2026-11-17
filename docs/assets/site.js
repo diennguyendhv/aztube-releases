@@ -33,6 +33,7 @@ var RELEASES = "https://github.com/diennguyendhv/aztube-releases/releases";
     ["https://applock.diennguyenaz.com", "📱", "AppLock", "Khóa ứng dụng trên Android bằng mã PIN. Miễn phí, không quảng cáo."],
     ["https://lockpc.diennguyenaz.com", "🔒", "LockPC", "Khóa thư mục và chặn ứng dụng trên Windows bằng một mật khẩu."],
     ["https://vinhaminh.diennguyenaz.com", "💰", "Ví Nhà Mình", "Sổ thu chi cho cá nhân và gia đình trên Android, vợ chồng dùng chung một ví."],
+    ["https://diennguyendhv.github.io/phong-tuyen-bo-bien/", "🎮", "Mười Hai Giờ Cát Lộc", "Game bắn súng giữ đồi cát Quảng Ngãi 1965. Chơi ngay trên trình duyệt, không cần cài."],
     ["https://diennguyenaz.com", "🎓", "Điền Nguyễn AZ", "Tin học văn phòng TP Vinh: học Word, Excel, PowerPoint thực hành, trực tiếp hoặc online."]
   ];
   var family = document.createElement("aside");
